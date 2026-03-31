@@ -1,0 +1,15 @@
+# Lingkungan Virtual
+venv/
+env/
+.env
+
+# Cache Python dan Pytest
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Database SQLite Lokal
+*.db
+*.sqlite3
+app.db

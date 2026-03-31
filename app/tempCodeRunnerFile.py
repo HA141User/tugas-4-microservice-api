@@ -1,0 +1,2 @@
+
+class ItemCreate(BaseModel):
